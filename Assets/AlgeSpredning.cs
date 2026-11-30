@@ -21,7 +21,7 @@ public class AlgeSpredning : MonoBehaviour
         // https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Random.Range.html
         Vector2 centrum = new Vector2(
             Random.Range(Left_wall.bounds.max.x, Right_wall.bounds.min.x),// hvor langt til venstre eller højre
-            Random.Range(Bund_wall.bounds.max.y, Top_wall.bounds.min.y) // hvor højt eller lavt 
+            Random.Range(Bund_wall.bounds.max.y, Top_wall.bounds.min.y) // hvor højt eller lavt
         );
 
         // Bliver ved med at lave nye algepletter, mens spillet kører.
