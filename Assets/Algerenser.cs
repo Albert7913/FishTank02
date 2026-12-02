@@ -15,12 +15,14 @@ public class Algerenser : MonoBehaviour
     private BoxCollider2D clickArea;
     private bool isDragging = false;
     private Vector3 dragOffset;
+    private SpriteRenderer cleanerRenderer;
 
 void Start()
 {
     // Find scenens hovedkamera og renserens klikområde.
     mainCamera = Camera.main;
     clickArea = GetComponent<BoxCollider2D>();
+    cleanerRenderer = GetComponent<SpriteRenderer>();
 }
 
 void Update()
@@ -61,10 +63,28 @@ void Update()
         isDragging = false;
     }
 
-    // Flyt renseren, mens vi trækker den.
     if (isDragging)
     {
-        transform.position = mouseWorldPosition + dragOffset;
-    }
+    Vector3 targetPosition = mouseWorldPosition + dragOffset;
+// https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Bounds-extents.html
+    float halfWidth = cleanerRenderer.bounds.extents.x;
+    float halfHeight = cleanerRenderer.bounds.extents.y;
+
+    // Brug væggenes indvendige kanter.
+    // Giv plads til hele renseren inden for væggene.
+    // https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Renderer-bounds.html
+    float minX = Left_wall.bounds.max.x + halfWidth;
+    float maxX = Right_wall.bounds.min.x - halfWidth;
+    float minY = Bund_wall.bounds.max.y + halfHeight;
+    float maxY = Top_wall.bounds.min.y - halfHeight;
+
+    // Hold positionen mellem de beregnede grænser.
+    // https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Mathf.Clamp.html
+    targetPosition.x = Mathf.Clamp(targetPosition.x, minX, maxX);
+    targetPosition.y = Mathf.Clamp(targetPosition.y, minY, maxY);
+
+    // Flyt renseren til den begrænsede position.
+    transform.position = targetPosition;
+}
 }
 }
