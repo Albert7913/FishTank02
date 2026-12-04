@@ -18,7 +18,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2425532568957602062, guid: 64b6219a6f53a6efdbd162e032c7423c, type: 3}
       propertyPath: m_Name
-      value: TestFish Variant
+      value: FishVariant1
       objectReference: {fileID: 0}
     - target: {fileID: 6389475331086236296, guid: 64b6219a6f53a6efdbd162e032c7423c, type: 3}
       propertyPath: m_LocalPosition.x
@@ -116,8 +116,33 @@ PrefabInstance:
       propertyPath: m_Points.m_Paths.Array.data[0].Array.data[5].y
       value: 0.43359375
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 4800741797880170208, guid: 64b6219a6f53a6efdbd162e032c7423c, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2425532568957602062, guid: 64b6219a6f53a6efdbd162e032c7423c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -6471512227955622512}
   m_SourcePrefab: {fileID: 100100000, guid: 64b6219a6f53a6efdbd162e032c7423c, type: 3}
+--- !u!1 &4600393907806752523 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2425532568957602062, guid: 64b6219a6f53a6efdbd162e032c7423c, type: 3}
+  m_PrefabInstance: {fileID: 2197432157644424709}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &-6471512227955622512
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4600393907806752523}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7d1ad09a3fa6b309873493c90036b16, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FishAIv3
+  swimSpeed: 3
+  turnSpeed: 4
+  arrivalDistance: 0.5
+  wallOffset: 0.5
