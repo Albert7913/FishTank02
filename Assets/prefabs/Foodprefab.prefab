@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 6425524286715346898}
   - component: {fileID: 5703980490127690823}
   - component: {fileID: 7546979817742115547}
-  - component: {fileID: -674933913475027414}
+  - component: {fileID: 6593510790510535583}
   m_Layer: 0
   m_Name: Foodprefab
   m_TagString: Untagged
@@ -159,7 +159,7 @@ CapsuleCollider2D:
   m_Offset: {x: -0.00000062508894, y: -0.0078711575}
   m_Size: {x: 1.2685268, y: 2.1416757}
   m_Direction: 0
---- !u!114 &-674933913475027414
+--- !u!114 &6593510790510535583
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
