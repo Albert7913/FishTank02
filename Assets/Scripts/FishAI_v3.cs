@@ -15,6 +15,10 @@ public class FishAIv3 : MonoBehaviour
     private BoxCollider2D tankBounds;
     private Vector2 targetPoint;
 
+    public int Hungerlevel = 100;
+
+    public Vector2 FoodprefabPosition { get; private set; }
+
     private void Start()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -83,4 +87,8 @@ public class FishAIv3 : MonoBehaviour
         Gizmos.color = Color.green;
         Gizmos.DrawSphere(targetPoint, 0.15f);
     }
+
+
+    //tanken her var at finde  det food der de spawnet ind i fishtank
+
 }
