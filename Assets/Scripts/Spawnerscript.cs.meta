@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 07eada1c457374f71a9b001c5a1966cb
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - foodPrefab: {fileID: 3668292635520045132, guid: 961cabbb14be34d0a88787c743e41c8c, type: 3}
+  - Right_Wall: {instanceID: 0}
+  - Left_Wall: {instanceID: 0}
+  - Top_Wall: {instanceID: 0}
+  - Bund_Wall: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
