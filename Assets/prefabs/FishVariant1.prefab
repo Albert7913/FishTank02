@@ -11,7 +11,7 @@ PrefabInstance:
     - target: {fileID: 1913278653999574314, guid: 64b6219a6f53a6efdbd162e032c7423c, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -712631045867808456, guid: f7ecd258260e5159796a7badfece91ed, type: 3}
+      objectReference: {fileID: 21300000, guid: adb8db4b635e943a3a630483a3e03a44, type: 3}
     - target: {fileID: 1913278653999574314, guid: 64b6219a6f53a6efdbd162e032c7423c, type: 3}
       propertyPath: m_Color.g
       value: 0.8520418
@@ -69,8 +69,12 @@ PrefabInstance:
       value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 8653762827566932608, guid: 64b6219a6f53a6efdbd162e032c7423c, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 0.64
+      objectReference: {fileID: 0}
+    - target: {fileID: 8653762827566932608, guid: 64b6219a6f53a6efdbd162e032c7423c, type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.y
-      value: 0.8828125
+      value: 0.64
       objectReference: {fileID: 0}
     - target: {fileID: 8653762827566932608, guid: 64b6219a6f53a6efdbd162e032c7423c, type: 3}
       propertyPath: m_Points.m_Paths.Array.data[0].Array.size
@@ -146,3 +150,4 @@ MonoBehaviour:
   turnSpeed: 4
   arrivalDistance: 0.5
   wallOffset: 0.5
+  Hungerlevel: 100
