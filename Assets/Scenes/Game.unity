@@ -615,6 +615,22 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 356782915454102319, guid: b149c44671fa5dd389d912d116d46446, type: 3}
+      propertyPath: m_Color.a
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 356782915454102319, guid: b149c44671fa5dd389d912d116d46446, type: 3}
+      propertyPath: m_Color.b
+      value: 0.9896107
+      objectReference: {fileID: 0}
+    - target: {fileID: 356782915454102319, guid: b149c44671fa5dd389d912d116d46446, type: 3}
+      propertyPath: m_Color.g
+      value: 0.8160377
+      objectReference: {fileID: 0}
+    - target: {fileID: 356782915454102319, guid: b149c44671fa5dd389d912d116d46446, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 356782915454102319, guid: b149c44671fa5dd389d912d116d46446, type: 3}
       propertyPath: m_SortingLayer
       value: 2
       objectReference: {fileID: 0}
@@ -1749,6 +1765,18 @@ PrefabInstance:
     - target: {fileID: 1642378979196111633, guid: 60dad1587df5a493a84e3b183881a733, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6119349296005569715, guid: 60dad1587df5a493a84e3b183881a733, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6119349296005569715, guid: 60dad1587df5a493a84e3b183881a733, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6119349296005569715, guid: 60dad1587df5a493a84e3b183881a733, type: 3}
+      propertyPath: m_Color.r
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6119349296005569715, guid: 60dad1587df5a493a84e3b183881a733, type: 3}
       propertyPath: m_SortingLayer
