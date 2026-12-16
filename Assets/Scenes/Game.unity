@@ -913,6 +913,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 1538319350}
     m_Modifications:
     - target: {fileID: 1913278653999574314, guid: 64b6219a6f53a6efdbd162e032c7423c, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 4b03de2698f20e640bd8e86d26384258, type: 3}
+    - target: {fileID: 1913278653999574314, guid: 64b6219a6f53a6efdbd162e032c7423c, type: 3}
       propertyPath: m_SortingLayer
       value: 2
       objectReference: {fileID: 0}
@@ -929,12 +933,20 @@ PrefabInstance:
       value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 6389475331086236296, guid: 64b6219a6f53a6efdbd162e032c7423c, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.07483133
+      objectReference: {fileID: 0}
+    - target: {fileID: 6389475331086236296, guid: 64b6219a6f53a6efdbd162e032c7423c, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.109531544
+      objectReference: {fileID: 0}
+    - target: {fileID: 6389475331086236296, guid: 64b6219a6f53a6efdbd162e032c7423c, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: -0.657
       objectReference: {fileID: 0}
     - target: {fileID: 6389475331086236296, guid: 64b6219a6f53a6efdbd162e032c7423c, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: -0.1476
       objectReference: {fileID: 0}
     - target: {fileID: 6389475331086236296, guid: 64b6219a6f53a6efdbd162e032c7423c, type: 3}
       propertyPath: m_LocalPosition.z
