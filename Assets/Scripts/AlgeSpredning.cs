@@ -81,7 +81,7 @@ public class AlgeSpredning : MonoBehaviour
 
                 // Venter et halvt sekund, før løkken fortsætter.
                 // https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/waitforseconds
-                yield return new WaitForSeconds(0.5f);
+                yield return new WaitForSeconds(0.2f);
             }
         }
     }
