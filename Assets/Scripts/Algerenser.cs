@@ -14,19 +14,19 @@ public class Algerenser : MonoBehaviour
     private Vector3 dragOffset;
     private SpriteRenderer cleanerRenderer;
 
-void Start()
-{
-    mainCamera = Camera.main;
-    clickArea = GetComponent<BoxCollider2D>();
-    cleanerRenderer = GetComponent<SpriteRenderer>();
-}
-
-void Update()
-{
-      if (Mouse.current == null)
+    void Start()
     {
-        return;
+        mainCamera = Camera.main;
+        clickArea = GetComponent<BoxCollider2D>();
+        cleanerRenderer = GetComponent<SpriteRenderer>();
     }
+
+    void Update()
+    {
+        if (Mouse.current == null)
+     {
+           return;
+     }
 
     Vector2 mouseScreenPosition = Mouse.current.position.ReadValue();
 
@@ -52,19 +52,20 @@ void Update()
 
     if (isDragging)
     {
-    Vector3 targetPosition = mouseWorldPosition + dragOffset;
-    float halfWidth = cleanerRenderer.bounds.extents.x;
-    float halfHeight = cleanerRenderer.bounds.extents.y;
+        Vector3 targetPosition = mouseWorldPosition + dragOffset;
 
-    float minX = Left_wall.bounds.max.x + halfWidth;
-    float maxX = Right_wall.bounds.min.x - halfWidth;
-    float minY = Bund_wall.bounds.max.y + halfHeight;
-    float maxY = Top_wall.bounds.min.y - halfHeight;
+        float halfWidth = cleanerRenderer.bounds.extents.x;
+        float halfHeight = cleanerRenderer.bounds.extents.y;
 
-    targetPosition.x = Mathf.Clamp(targetPosition.x, minX, maxX);
-    targetPosition.y = Mathf.Clamp(targetPosition.y, minY, maxY);
+        float minX = Left_wall.bounds.max.x + halfWidth;
+        float maxX = Right_wall.bounds.min.x - halfWidth;
+        float minY = Bund_wall.bounds.max.y + halfHeight;
+        float maxY = Top_wall.bounds.min.y - halfHeight;
 
-    transform.position = targetPosition;
-}
-}
+        targetPosition.x = Mathf.Clamp(targetPosition.x, minX, maxX);
+        targetPosition.y = Mathf.Clamp(targetPosition.y, minY, maxY);
+
+        transform.position = targetPosition;
+    }
+    }
 }
