@@ -1092,7 +1092,7 @@ TextMesh:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1168912336}
-  m_Text: "klik mellemrum for at fodre fiskende\nFjern Algerne der opst\xE5r p\xE5 glasset\n"
+  m_Text: "Tast mellemrum for at fodre fiskene\nFjern algerne ved at f\xF8re algerenseren over akvarieglasset med musen\n"
   m_OffsetZ: 0
   m_CharacterSize: 0.1
   m_LineSpacing: 1
@@ -1164,7 +1164,7 @@ Transform:
   m_GameObject: {fileID: 1168912336}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -4.5, y: 7, z: 0}
+  m_LocalPosition: {x: -8.94, y: 7, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
