@@ -6,8 +6,6 @@ public class FishAIv3 : MonoBehaviour
     [Header("Movement")]
     [SerializeField] private float swimSpeed = 2f;
     [SerializeField] private float turnSpeed = 3f;
-
-    [Header("Behaviour")]
     [SerializeField] private float arrivalDistance = 0.5f;
     [SerializeField] private float wallOffset = 0.5f;
 
@@ -32,10 +30,10 @@ public class FishAIv3 : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
 
         TankArea tank = FindAnyObjectByType<TankArea>();
-
+        //Hvis der ikke er et tank area kan fisken ikke navigere, tjek at tankArea eksisterer
         if (tank == null)
         {
-            Debug.LogError("No TankArea found!");
+            Debug.LogError("No TankArea found, check if tankArea is in the scene");
             enabled = false;
             return;
         }
@@ -45,7 +43,7 @@ public class FishAIv3 : MonoBehaviour
         ChooseNewTarget();
     }
 
-    private void Update()
+    private void Update() //Hver eneste frame
     {
         // leder efter mad af og til
         foodSearchTimer += Time.deltaTime;
@@ -58,16 +56,16 @@ public class FishAIv3 : MonoBehaviour
         }
     }
 
-    private void FixedUpdate()
+    private void FixedUpdate() //Hver eneste frame når relevant
     {
-        Vector2 currentPosition = rb.position;
+        Vector2 currentPosition = rb.position; 
 
         // Hvis maden eksisterer, så er den destinationen
         if (targetFood != null)
         {
             targetPoint = targetFood.transform.position;
         }
-
+        //direction
         Vector2 direction =
             (targetPoint - currentPosition).normalized;
 
@@ -87,7 +85,7 @@ public class FishAIv3 : MonoBehaviour
         float distance =
             Vector2.Distance(currentPosition, targetPoint);
 
-        // If the fish is targeting food
+        // Hvis fisken er efter mad
         if (targetFood != null)
         {
             if (distance <= eatingDistance)
@@ -97,7 +95,7 @@ public class FishAIv3 : MonoBehaviour
         }
         else
         {
-            // Normal wandering behaviour
+            // Nar fisken ikke er -> normal
             if (distance <= arrivalDistance)
             {
                 ChooseNewTarget();
@@ -105,10 +103,10 @@ public class FishAIv3 : MonoBehaviour
         }
     }
 
-    // Find the closest food object
+    // Find nærmeste mad
     private void FindFood()
     {
-        // Don't search if already chasing food
+        // hvis den allerede er efter mad, behøver den ikke søge
         if (targetFood != null)
         {
             return;
@@ -135,30 +133,29 @@ public class FishAIv3 : MonoBehaviour
             }
         }
 
-        // Set the closest food as the target
+        // nærmeste mad sættes som mål
         if (closestFood != null)
         {
             targetFood = closestFood;
         }
     }
 
-    // Eat the food when close enough
+    // spiser mad og fjerner mad fra spillet
     private void EatFood()
     {
         if (targetFood == null)
         {
             return;
         }
-
-        // Remove food from the scene
+        
         Destroy(targetFood);
 
         targetFood = null;
 
-        // Increase hunger level
+        // hunger level op
         Hungerlevel = Mathf.Min(Hungerlevel + 20, 100);
 
-        // Return to wandering
+        // almindelig bevægelse
         ChooseNewTarget();
     }
 

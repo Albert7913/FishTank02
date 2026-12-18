@@ -65,6 +65,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 6200000, guid: be56d4406301bd93eb9c6f68935dbc83, type: 2}
     - target: {fileID: 8653762827566932608, guid: 64b6219a6f53a6efdbd162e032c7423c, type: 3}
+      propertyPath: m_AutoTiling
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8653762827566932608, guid: 64b6219a6f53a6efdbd162e032c7423c, type: 3}
       propertyPath: m_SpriteTilingProperty.pivot.y
       value: 0.5
       objectReference: {fileID: 0}
@@ -150,4 +154,6 @@ MonoBehaviour:
   turnSpeed: 4
   arrivalDistance: 0.5
   wallOffset: 0.5
+  eatingDistance: 0.5
+  foodDetectionInterval: 0.5
   Hungerlevel: 100
