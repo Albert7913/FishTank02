@@ -61,3 +61,4 @@ public class AlgeSpredning : MonoBehaviour
         }
     }
 }
+//kodeforfatter: Michelle Doran
