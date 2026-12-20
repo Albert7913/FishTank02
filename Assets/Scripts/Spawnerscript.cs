@@ -1,11 +1,11 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-
+//Albert
 //https://www.youtube.com/watch?v=aBzpvUXibw0
 public class SpawnerScript : MonoBehaviour 
 {
-    public GameObject foodPrefab;
+    public GameObject foodPrefab;   
     private Vector2 randomPosition;
     public GameObject Right_Wall;
     public GameObject Left_Wall;

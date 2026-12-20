@@ -1,5 +1,5 @@
 using UnityEngine;
-
+//bjørn
 public class FishAIv2 : MonoBehaviour
 {
     [SerializeField] private BoxCollider2D tankBounds;

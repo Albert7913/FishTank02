@@ -1,5 +1,5 @@
 using UnityEngine;
-
+//Bjørn
 [RequireComponent(typeof(Rigidbody2D))]
 public class FishAIv3 : MonoBehaviour
 {
@@ -51,7 +51,6 @@ public class FishAIv3 : MonoBehaviour
         if (foodSearchTimer >= foodDetectionInterval)
         {
             foodSearchTimer = 0f;
-
             FindFood();
         }
     }
