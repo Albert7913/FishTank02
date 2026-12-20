@@ -10,3 +10,4 @@ public class TankArea : MonoBehaviour
         Bounds = GetComponent<BoxCollider2D>();
     }
 }
+//Kode: Bjørn BF

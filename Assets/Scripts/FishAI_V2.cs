@@ -1,5 +1,5 @@
 using UnityEngine;
-//bjørn
+//Tidlig version af fishAI, ikke anvendt i det endelige projekt
 public class FishAIv2 : MonoBehaviour
 {
     [SerializeField] private BoxCollider2D tankBounds;
@@ -71,3 +71,4 @@ public class FishAIv2 : MonoBehaviour
         Gizmos.DrawSphere(targetPoint, 0.2f);
     }
 }
+//Kode: Bjørn BF
